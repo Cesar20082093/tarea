@@ -1,0 +1,11 @@
+C:\Users\altod\OneDrive\Documentos\ITEC\PRIMER PARCIAL\PROGRAMACIO\Radio Botones\bin\Debug\Radio Botones.exe.config
+C:\Users\altod\OneDrive\Documentos\ITEC\PRIMER PARCIAL\PROGRAMACIO\Radio Botones\bin\Debug\Radio Botones.exe
+C:\Users\altod\OneDrive\Documentos\ITEC\PRIMER PARCIAL\PROGRAMACIO\Radio Botones\bin\Debug\Radio Botones.pdb
+C:\Users\altod\OneDrive\Documentos\ITEC\PRIMER PARCIAL\PROGRAMACIO\Radio Botones\obj\Debug\Radio Botones.csproj.AssemblyReference.cache
+C:\Users\altod\OneDrive\Documentos\ITEC\PRIMER PARCIAL\PROGRAMACIO\Radio Botones\obj\Debug\Radio_Botones.Form1.resources
+C:\Users\altod\OneDrive\Documentos\ITEC\PRIMER PARCIAL\PROGRAMACIO\Radio Botones\obj\Debug\Radio_Botones.Properties.Resources.resources
+C:\Users\altod\OneDrive\Documentos\ITEC\PRIMER PARCIAL\PROGRAMACIO\Radio Botones\obj\Debug\Radio Botones.csproj.GenerateResource.cache
+C:\Users\altod\OneDrive\Documentos\ITEC\PRIMER PARCIAL\PROGRAMACIO\Radio Botones\obj\Debug\Radio Botones.csproj.CoreCompileInputs.cache
+C:\Users\altod\OneDrive\Documentos\ITEC\PRIMER PARCIAL\PROGRAMACIO\Radio Botones\obj\Debug\Radio Botones.exe
+C:\Users\altod\OneDrive\Documentos\ITEC\PRIMER PARCIAL\PROGRAMACIO\Radio Botones\obj\Debug\Radio Botones.pdb
+C:\Users\altod\OneDrive\Documentos\ITEC\PRIMER PARCIAL\PROGRAMACIO\Radio Botones\obj\Debug\Radio_Botones.Notafinal.resources
